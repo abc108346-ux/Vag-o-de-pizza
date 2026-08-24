@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-vagao-red: #F13035;
+  --color-vagao-darkred: #C91F27;
+  --color-vagao-yellow: #F5B83D;
+  --color-vagao-blue: #18A9D8;
+  --color-vagao-green: #16A85A;
+  --color-vagao-orange: #F4A23A;
+  
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FAFAFA;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}

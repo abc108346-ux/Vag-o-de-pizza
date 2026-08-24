@@ -1,0 +1,8 @@
+{
+  "name": "Vagão de Pizzas",
+  "description": "Landing page profissional para a pizzaria Vagão de Pizzas de Juiz de Fora - MG",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
